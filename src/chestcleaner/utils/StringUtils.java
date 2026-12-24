@@ -69,7 +69,7 @@ public class StringUtils {
                 curLineChars = part.length();
             } else {
                 double lineRatio = part.length() / maxCharsPerLine;
-                countLines += Math.ceil(lineRatio);
+                countLines += (int) Math.ceil(lineRatio);
                 curLineChars = (int) (part.length() - ((int)lineRatio * maxCharsPerLine));
             }
         }
